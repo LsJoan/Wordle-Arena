@@ -1,0 +1,6 @@
+{
+  "name": "Wordle Multiplayer Arena",
+  "description": "A real-time multiplayer Wordle clone where you compete against friends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
